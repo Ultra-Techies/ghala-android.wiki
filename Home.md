@@ -13,13 +13,13 @@ Welcome to the ghala-android wiki!. This is an android version of a warehouse ma
 *  [Contributing](#contributing)
 
 ## Documentation
-You can find a more detailed app documentation [here](https://github.com/Ultra-Techies/ghala-android#readme)
+You can find a more about the app documentation from [here](https://github.com/Ultra-Techies/ghala-android#readme)
 
 ## App Design
 WIP
 
 ## API Communication
-We are going to use [retrofit](https://square.github.io/retrofit/) and [okhttp](https://square.github.io/okhttp/) to make http requests to the backend and to also receive responses from the backend, you can find more about the end points [here](https://github.com/Ultra-Techies/ghala-backend)
+We are going to use [retrofit](https://square.github.io/retrofit/) and [okhttp](https://square.github.io/okhttp/) to make http requests to the backend and to also receive responses from the backend, you can find more about the end points from [here](https://github.com/Ultra-Techies/ghala-backend)
 
 ## Maintainers
 This project is maintained by:
